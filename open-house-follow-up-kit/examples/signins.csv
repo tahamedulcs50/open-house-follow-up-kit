@@ -1,0 +1,6 @@
+name,email,phone,property,consent,notes
+Alex Example,alex@example.com,555-0101,12 Demo Street,yes,Liked the kitchen
+Alex Example,alex@example.com,555-0101,12 Demo Street,yes,Duplicate row
+Jamie Sample,jamie@example.com,555-0102,12 Demo Street,yes,Asked about closing timeline
+Robin Demo,robin@example.com,555-0103,12 Demo Street,no,Opted out
+Sam Placeholder,sam@example.com,555-0104,12 Demo Street,,No consent recorded
